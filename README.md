@@ -1,6 +1,6 @@
 # Hasitha SupportFlow — AI Customer Support Platform
 
-An intelligent, agentic customer support platform built by **Hasitha** that automates the initial stages of customer inquiry processing — classifying intent, analyzing sentiment, retrieving knowledge via RAG, drafting responses, and escalating to human agents when needed. Powered by a local LLM via [Ollama](https://ollama.com) and semantic search via FAISS.
+An intelligent customer support platform built by **Hasitha** that automates the initial stages of customer inquiry processing — classifying intent, analyzing sentiment, retrieving knowledge via semantic search (FAISS), drafting responses, and escalating to human agents when needed.
 
 ---
 
@@ -30,7 +30,7 @@ Hasitha SupportFlow receives customer queries and autonomously:
 4. **Drafts** a tailored preliminary response
 5. **Escalates** to a human agent when necessary
 
-All NLP and vector search tasks run locally — no external paid API keys required.
+Everything runs out of the box with pure Python and local semantic vector search — no external API keys or extra servers required.
 
 ---
 
@@ -47,7 +47,7 @@ Incoming inquiries are categorized into one of four types:
 | 💬 General Inquiry | Everything else |
 
 ### Intelligent Actions per Intent
-- **Technical Support** — Searches the knowledge base using RAG (Retrieval-Augmented Generation) and returns relevant solutions.
+- **Technical Support** — Searches the knowledge base using semantic vector search (FAISS) and returns relevant solutions.
 - **Feature Requests** — Extracts the core feature summary and logs it to `backend/data/feature_requests.log`.
 - **Sales Leads** — Gathers missing qualification details (such as company name) before handing off to sales.
 
@@ -58,8 +58,8 @@ Human escalation is automatically triggered when:
 - A sales inquiry has gathered initial qualification info and is ready for a representative
 
 ### Other Highlights
-- 🧠 **Local LLM** via Ollama (`phi3:mini`) — runs privately and offline
 - 🔍 **Semantic Search** with FAISS + `sentence-transformers` (`all-MiniLM-L6-v2`)
+- ⚡ **FastAPI Backend** with automatic interactive API docs (`/docs`)
 - 🖥️ **React Frontend** with Chakra UI for a clean support chat interface
 - 🪲 **Debug Panel** showing detected intent, sentiment, KB similarity scores, and escalation reasoning
 ---
@@ -73,11 +73,9 @@ Human escalation is automatically triggered when:
 | Python 3.8+ | Core language |
 | FastAPI | REST API framework |
 | Uvicorn | ASGI server |
-| Ollama (`phi3:mini`) | Local LLM inference |
 | `sentence-transformers` | Text embeddings |
 | `faiss-cpu` | Vector similarity search |
 | Pydantic | Data validation |
-| Requests | HTTP client for Ollama |
 
 ### Frontend
 
@@ -92,7 +90,7 @@ Human escalation is automatically triggered when:
 ## Project Structure
 
 ```text
-hasitha-supportflow/
+SupportFlow-AI/
 ├── backend/
 │   ├── app/
 │   │   ├── main.py             # FastAPI routes and startup lifecycle
@@ -119,8 +117,8 @@ hasitha-supportflow/
 
 - **Python** 3.8 or higher
 - **Node.js** LTS (includes npm)
-- **Ollama** — download from [https://ollama.com](https://ollama.com)
 - **Git**
+
 ---
 
 ## Setup & Installation
@@ -128,21 +126,11 @@ hasitha-supportflow/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com<your-username>/hasitha-supportflow.git
-cd hasitha-supportflow
+git clone https://github.com
+cd SupportFlow-AI
 ```
 
-### 2. Set Up Ollama
-
-Ensure Ollama is installed and running, then pull the required model:
-
-```bash
-ollama pull phi3:mini
-```
-
-> **Note:** Start the Ollama server with `ollama serve` if it is not already running in the background.
-
-### 3. Set Up the Backend
+### 2. Set Up the Backend
 
 ```bash
 cd backend
@@ -160,7 +148,7 @@ venv\Scripts\activate.bat
 pip install -r requirements.txt
 ```
 
-### 4. Set Up the Frontend
+### 3. Set Up the Frontend
 
 ```bash
 cd ../frontend
@@ -175,7 +163,7 @@ Open **two terminals** — one for the backend and one for the frontend.
 
 ### Terminal 1 — Start the Backend
 
-From `hasitha-supportflow/backend/` with your virtual environment active:
+From `SupportFlow-AI/backend/` with your virtual environment active:
 
 ```bash
 python -m uvicorn app.main:app --reload --port 8000
@@ -185,7 +173,7 @@ The API will be available at: **http://localhost:8000**
 
 ### Terminal 2 — Start the Frontend
 
-From `hasitha-supportflow/frontend/`:
+From `SupportFlow-AI/frontend/`:
 
 ```bash
 npm start
@@ -217,9 +205,9 @@ The knowledge base is stored at `backend/data/knowledge_base.json`. You can add 
 
 | What | Where |
 |---|---|
-| Change the LLM model | `backend/app/agent_logic.py` → `OLLAMA_MODEL_NAME` |
 | Edit knowledge base entries | `backend/data/knowledge_base.json` |
-| Adjust similarity threshold & escalation rules | `backend/app/agent_logic.py` |
+| Adjust intent keywords & escalation rules | `backend/app/agent_logic.py` |
+| Tune semantic search threshold | `backend/app/kb_manager.py` |
 | Modify UI components | `frontend/src/` |
 
 ---
@@ -227,4 +215,5 @@ The knowledge base is stored at `backend/data/knowledge_base.json`. You can add 
 ## Author
 
 **Hasitha**  
+GitHub: [@SaiHasitha07](https://github.com)  
 Contact: `hasithasweetu@gmail.com`
