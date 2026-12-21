@@ -1,0 +1,44 @@
+name: SupportFlow CI
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  backend:
+    name: Backend tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install test dependencies
+        run: |
+          # Tests use simulated embeddings and do not need PyTorch.
+          grep -v '^sentence-transformers' requirements.txt > "$RUNNER_TEMP/test-requirements.txt"
+          python -m pip install -r "$RUNNER_TEMP/test-requirements.txt" "httpx>=0.28,<1"
+      - name: Run backend tests
+        run: python -m unittest discover -s tests -v
+
+  frontend:
+    name: Frontend build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "24"
+      - name: Install frontend dependencies
+        run: npm install --no-audit --no-fund
+      - name: Build dashboard
+        run: npm run build
