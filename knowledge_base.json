@@ -1,0 +1,303 @@
+[
+  {
+    "id": "kb001",
+    "topic": "Password Reset",
+    "keywords": [
+      "password",
+      "reset",
+      "forgot",
+      "login",
+      "account access"
+    ],
+    "question_variants": [
+      "How do I reset my password?",
+      "I forgot my password, what to do?",
+      "Can't log in, need to reset password."
+    ],
+    "answer": "Choose Forgot password on the sign-in page and enter your account email. Open the newest reset link and choose a unique password. Never share the link or password in chat."
+  },
+  {
+    "id": "kb002",
+    "topic": "Software Installation Error",
+    "keywords": [
+      "install",
+      "setup",
+      "error",
+      "failed",
+      "stuck"
+    ],
+    "question_variants": [
+      "I'm getting an error during installation.",
+      "The software setup failed.",
+      "Installation is stuck at 50%."
+    ],
+    "answer": "Check the operating system requirements and free disk space. Download a fresh installer from the official site and keep security software enabled. If installation still fails, share the error code and operating system version with support."
+  },
+  {
+    "id": "kb003",
+    "topic": "Billing Inquiry",
+    "keywords": [
+      "billing",
+      "invoice",
+      "payment",
+      "subscription",
+      "charge"
+    ],
+    "question_variants": [
+      "I have a question about my bill.",
+      "Where can I find my invoices?",
+      "How do I download a receipt?"
+    ],
+    "answer": "Open Billing in your account and look for invoice history. Choose the billing period and download the receipt. If the section is missing, ask your workspace billing administrator."
+  },
+  {
+    "id": "kb004",
+    "topic": "API Rate Limits",
+    "keywords": [
+      "api",
+      "rate limit",
+      "quota",
+      "requests",
+      "throttling"
+    ],
+    "question_variants": [
+      "What are the API rate limits?",
+      "I'm getting a 429 error.",
+      "How can I increase my API quota?"
+    ],
+    "answer": "HTTP 429 means too many requests. Follow the Retry-After header if present. Otherwise space out retries using exponential backoff. Check your plan for quotas and contact support to request a higher limit."
+  },
+  {
+    "id": "kb005",
+    "topic": "Missing reset email",
+    "keywords": [
+      "missing",
+      "reset",
+      "email"
+    ],
+    "question_variants": [
+      "My reset email never arrived.",
+      "Where is my password reset link?",
+      "I requested a reset but my inbox is empty."
+    ],
+    "answer": "Check spam and confirm the email address used at signup. If you signed up through a single sign-on provider, reset your password there. Otherwise request a fresh link and use only the latest email."
+  },
+  {
+    "id": "kb006",
+    "topic": "Two-factor authentication recovery",
+    "keywords": [
+      "two-factor",
+      "authentication",
+      "recovery"
+    ],
+    "question_variants": [
+      "I lost my authenticator phone.",
+      "My 2FA code does not work.",
+      "How do I sign in without my authenticator?"
+    ],
+    "answer": "Check that your device clock is set automatically. If the device is lost, use a saved recovery code on the official sign-in page or contact support for identity verification. Keep all codes private."
+  },
+  {
+    "id": "kb007",
+    "topic": "Suspicious account activity",
+    "keywords": [
+      "suspicious",
+      "account",
+      "activity"
+    ],
+    "question_variants": [
+      "Someone else logged into my account.",
+      "I see a login from an unknown device.",
+      "I think my account was hacked."
+    ],
+    "answer": "From a trusted device, open the official site directly, change your password and revoke unfamiliar sessions. Enable two-factor authentication and report the activity to security support immediately."
+  },
+  {
+    "id": "kb008",
+    "topic": "Payment declined",
+    "keywords": [
+      "payment",
+      "declined"
+    ],
+    "question_variants": [
+      "My payment failed.",
+      "Why was my card declined?",
+      "My subscription renewal payment was rejected."
+    ],
+    "answer": "Check the expiry date and billing address in the secure payment form. Ask your bank about any restrictions before retrying. Never send card numbers or security codes in chat."
+  },
+  {
+    "id": "kb009",
+    "topic": "Duplicate charge",
+    "keywords": [
+      "duplicate",
+      "charge"
+    ],
+    "question_variants": [
+      "I was charged twice.",
+      "Why are there two payments for one invoice?",
+      "I see a duplicate transaction."
+    ],
+    "answer": "Check whether both charges have posted or one is pending. If both posted, contact billing support with the transaction dates and invoice reference. Avoid sharing full bank statements."
+  },
+  {
+    "id": "kb010",
+    "topic": "Refund request",
+    "keywords": [
+      "refund",
+      "request"
+    ],
+    "question_variants": [
+      "How do I get a refund?",
+      "Can I get my money back?",
+      "I want a refund for my renewal."
+    ],
+    "answer": "Contact billing support through the official help channel with the invoice reference and reason for the request. Eligibility and timing depend on the purchase terms. Ask separately about stopping future renewals."
+  },
+  {
+    "id": "kb011",
+    "topic": "Cancel subscription",
+    "keywords": [
+      "cancel",
+      "subscription"
+    ],
+    "question_variants": [
+      "How do I cancel my subscription?",
+      "Stop my plan from renewing.",
+      "Where can I turn off auto renewal?"
+    ],
+    "answer": "Open subscription management with your billing provider. Select cancellation, review the effective date and confirm. Keep the confirmation for your records. For app store purchases use that store's subscription settings."
+  },
+  {
+    "id": "kb012",
+    "topic": "Change subscription plan",
+    "keywords": [
+      "change",
+      "subscription",
+      "plan"
+    ],
+    "question_variants": [
+      "Can I upgrade my plan?",
+      "How do I downgrade my subscription?",
+      "I want to switch to annual billing."
+    ],
+    "answer": "Open the billing settings for your workspace and compare plan options. Review the price, effective date and any changes to access or storage before confirming."
+  },
+  {
+    "id": "kb013",
+    "topic": "Update payment method",
+    "keywords": [
+      "update",
+      "payment",
+      "method"
+    ],
+    "question_variants": [
+      "How do I change my card?",
+      "My saved card expired.",
+      "Where can I update payment details?"
+    ],
+    "answer": "Use the secure payment methods page in your billing account. Add the replacement method and verify which one is selected for recurring charges. Keep payment details out of chat."
+  },
+  {
+    "id": "kb014",
+    "topic": "Blank dashboard",
+    "keywords": [
+      "blank",
+      "dashboard"
+    ],
+    "question_variants": [
+      "My dashboard is blank.",
+      "The page keeps loading forever.",
+      "The app shows a white screen."
+    ],
+    "answer": "Save any open work and reload the page. Try a private window in an updated browser. If the issue persists, report the browser version and time of the issue without sharing private page content."
+  },
+  {
+    "id": "kb015",
+    "topic": "File upload failure",
+    "keywords": [
+      "file",
+      "upload",
+      "failure"
+    ],
+    "question_variants": [
+      "Why won't my file upload?",
+      "The upload keeps failing.",
+      "My attachment is too large."
+    ],
+    "answer": "Check the allowed file types and size shown in the upload form. Try a small supported file to isolate the problem. If that fails too, report the error message without attaching confidential files."
+  },
+  {
+    "id": "kb016",
+    "topic": "API authentication error",
+    "keywords": [
+      "api",
+      "authentication",
+      "error"
+    ],
+    "question_variants": [
+      "My API returns 401.",
+      "Why is my API token invalid?",
+      "I get unauthorized when calling the API."
+    ],
+    "answer": "Check that the token belongs to the correct environment and follows the documented authorization format. Replace expired or exposed tokens through the official dashboard. Never paste tokens into chat."
+  },
+  {
+    "id": "kb017",
+    "topic": "Workspace access denied",
+    "keywords": [
+      "workspace",
+      "access",
+      "denied"
+    ],
+    "question_variants": [
+      "I get a forbidden error when opening a project.",
+      "Why can’t I access my team workspace?",
+      "I see a 403 permission error."
+    ],
+    "answer": "Confirm that you are signed in with the invited email and have selected the correct workspace. Ask the workspace administrator to verify membership and the role required for that project."
+  },
+  {
+    "id": "kb018",
+    "topic": "Missing invitation",
+    "keywords": [
+      "missing",
+      "invitation"
+    ],
+    "question_variants": [
+      "My team invitation never arrived.",
+      "How can I resend a workspace invite?",
+      "The invitation link expired."
+    ],
+    "answer": "Check spam and confirm the invited address with the workspace administrator. Ask them to resend the invitation, then open the latest link while signed in to the matching account."
+  },
+  {
+    "id": "kb019",
+    "topic": "Account deletion",
+    "keywords": [
+      "account",
+      "deletion"
+    ],
+    "question_variants": [
+      "How do I permanently delete my account?",
+      "Can I close my account and erase my data?",
+      "I want to request data deletion."
+    ],
+    "answer": "Export anything you need first and review active subscriptions. Use account privacy settings or the official privacy support channel to request deletion. Confirm the scope and any retention requirements before proceeding."
+  },
+  {
+    "id": "kb020",
+    "topic": "Export account data",
+    "keywords": [
+      "export",
+      "account",
+      "data"
+    ],
+    "question_variants": [
+      "How do I export my data?",
+      "Can I download a copy of my records?",
+      "Where can I request my personal data?"
+    ],
+    "answer": "Look for an export option in account privacy settings. If unavailable, contact the privacy team through the official support channel. Store downloaded records securely and avoid sharing the export link."
+  }
+]
